@@ -1,10 +1,11 @@
+require("dotenv").config();
+
 const dashboardRoutes = require("./routes/dashboardRoutes");
 const enrollmentRoutes = require("./routes/enrollmentRoutes");
 const facultyRoutes = require("./routes/facultyRoutes");
 const courseRoutes = require("./routes/courseRoutes");
 const express = require("express");
 const cors = require("cors");
-require("dotenv").config();
 
 console.log("App Started");
 

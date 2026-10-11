@@ -8,6 +8,7 @@ import Courses from "./pages/Courses";
 import Faculty from "./pages/Faculty";
 import Enrollments from "./pages/Enrollments";
 import Settings from "./pages/Settings";
+import CourseDetails from "./pages/CourseDetails";
 import MainLayout from "./components/MainLayout";
 
 function App() {
@@ -19,6 +20,11 @@ function App() {
                 {/* Login - Navbar & Sidebar vaddu */}
                 <Route path="/" element={<Login />} />
                 <Route path="/signup" element={<Signup />} />
+               
+                <Route
+    path="/courses/:id"
+    element={<CourseDetails />}
+/>
 
                 {/* Common Layout */}
                 <Route element={<MainLayout />}>

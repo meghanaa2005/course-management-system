@@ -439,20 +439,240 @@ body {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .dashboard {
+        padding: 25px;
+    }
+
+    .sidebar {
+        width: 200px;
+    }
 }
+
+/* ================= MOBILE RESPONSIVE ================= */
 
 @media (max-width: 600px) {
 
-    .sidebar {
-        width: 180px;
+    /* ================= NAVBAR ================= */
+
+    .navbar {
+        min-height: 65px;
+        height: auto;
+        padding: 12px 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
     }
 
-    .dashboard {
-        padding: 20px;
+    .navbar-left {
+        flex: 1;
+        min-width: 0;
     }
+
+    .academic-year {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .navbar-right {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .admin-info {
+        display: none;
+    }
+
+    .dropdown-arrow {
+        display: none;
+    }
+
+    .notification {
+        font-size: 16px;
+    }
+
+    .logout-btn {
+        padding: 7px 10px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+
+    /* ================= MAIN LAYOUT ================= */
+
+    .main-layout {
+        display: block;
+        min-height: auto;
+        width: 100%;
+    }
+
+
+    /* ================= SIDEBAR ================= */
+
+    .sidebar {
+        width: 100%;
+        padding: 10px;
+
+        border-right: none;
+        border-bottom: 1px solid #e5e7eb;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        display: block;
+
+        white-space: nowrap;
+    }
+
+    .sidebar-brand {
+        display: none;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        overflow-x: auto;
+        width: 100%;
+
+        padding-bottom: 2px;
+    }
+
+    .menu-title {
+        display: none;
+    }
+
+    .sidebar-bottom {
+        display: flex;
+        margin-top: 6px;
+    }
+
+    .sidebar a {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+
+        flex: 0 0 auto;
+
+        padding: 9px 12px;
+        margin-bottom: 0;
+
+        border-radius: 7px;
+
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+
+    /* ================= PAGE CONTENT ================= */
+
+    .page-content {
+        width: 100%;
+        min-width: 0;
+        overflow-x: hidden;
+    }
+
+
+    /* ================= DASHBOARD ================= */
+
+    .dashboard {
+        width: 100%;
+        min-width: 0;
+
+        padding: 20px 15px;
+    }
+
+    .dashboard h1 {
+        font-size: 24px;
+    }
+
+    .dashboard h2 {
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+
+    /* ================= DASHBOARD CARDS ================= */
 
     .dashboard-cards {
         grid-template-columns: 1fr;
+        gap: 15px;
     }
 
+    .card {
+        padding: 20px;
+    }
+
+    .card p {
+        font-size: 28px;
+    }
+
+
+    /* ================= PAGE HEADER ================= */
+
+    .page-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .page-header button {
+        width: 100%;
+    }
+
+
+    /* ================= FORMS ================= */
+
+    .student-form {
+        width: 100%;
+        max-width: none;
+
+        padding: 18px;
+    }
+
+    .student-form button {
+        margin-bottom: 8px;
+    }
+
+
+    /* ================= TABLES ================= */
+
+    .students-table {
+        display: block;
+        width: 100%;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+    }
+
+    .students-table th,
+    .students-table td {
+        padding: 11px;
+        font-size: 13px;
+    }
+
+
+    /* ================= LOGIN / SIGNUP ================= */
+
+    .login-page {
+        padding: 20px;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 400px;
+
+        padding: 25px 20px;
+    }
+
+    .login-card h1 {
+        font-size: 21px;
+    }
+
+    .login-card h2 {
+        font-size: 18px;
+    }
 }
